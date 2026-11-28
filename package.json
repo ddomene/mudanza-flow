@@ -1,0 +1,31 @@
+{
+  "name": "mudanza-flow",
+  "version": "1.0.0",
+  "description": "Gestor profesional de compras y últimos detalles de mudanza",
+  "main": "server.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "check": "node scripts/start.js --check-only",
+    "server": "node server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "app": "node server.js"
+  },
+  "keywords": ["mudanza", "compras", "checklist", "hogar", "presupuesto"],
+  "author": "ddomene",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ddomene/mudanza-flow.git"
+  },
+  "homepage": "https://github.com/ddomene/mudanza-flow#readme",
+  "bugs": {
+    "url": "https://github.com/ddomene/mudanza-flow/issues"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}

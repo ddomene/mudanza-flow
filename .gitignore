@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+frontend/node_modules/
+
+# Build de producción (se regenera automáticamente al ejecutar npm start / iniciar.bat)
+frontend/dist/
+
+# Datos locales y copias de seguridad personales (el servidor recrea data/mudanza_data.json automáticamente)
+data/*.json
+
+# Variables de entorno y logs
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
