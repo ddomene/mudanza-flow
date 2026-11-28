@@ -1,5 +1,9 @@
 # 📦 MudanzaFlow
 
+[![🇪🇸 Español](https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8%20Espa%C3%B1ol-4F46E5?style=for-the-badge)](./README.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-475569?style=for-the-badge)](./README.en.md)
+[![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-475569?style=for-the-badge)](./README.fr.md)
+
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=000)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
@@ -132,7 +136,7 @@ El backend Express expone los siguientes endpoints en `http://localhost:3001`:
 ## 📁 Estructura del Proyecto
 
 ```text
-Mudanza/
+mudanza-flow/
 ├── data/
 │   └── mudanza_data.json                  # Base de datos local en disco (creada automáticamente)
 ├── frontend/                              # Aplicación cliente React 19 + Vite 8 + Tailwind CSS
@@ -156,7 +160,9 @@ Mudanza/
 │   │   │   ├── fridgesData.js             # 43 modelos y diccionario técnico de frigoríficos
 │   │   │   └── appliancesData.js          # Catálogos base y glosarios de lavadoras, secadoras y lavavajillas
 │   │   ├── services/api.js                # Cliente REST con fallback automático a localStorage
-│   │   ├── utils/pdfExport.js             # Generador de factura PDF (jsPDF)
+│   │   ├── utils/
+│   │   │   ├── pdfExport.js               # Generador de factura PDF (jsPDF)
+│   │   │   └── safeUrl.js                 # Validación segura de enlaces externos (http/https)
 │   │   └── App.jsx                        # Orquestador principal
 │   └── package.json
 ├── scripts/
@@ -165,7 +171,10 @@ Mudanza/
 ├── iniciar.bat                            # Lanzador de doble clic para Windows
 ├── iniciar.ps1                            # Lanzador para PowerShell
 ├── package.json
-└── README.md
+├── LICENSE
+├── README.md                              # Documentación en español
+├── README.en.md                           # Documentación en inglés
+└── README.fr.md                           # Documentación en francés
 ```
 
 ---
